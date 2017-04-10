@@ -3,4 +3,9 @@
 2. Installation
 3. Updates
 
-**[Usage]()**
+**[Before you start]()**
+1. Framework
+2. System and Architectures used
+
+**[How to implement stuff]()**
+* Multiple .....
