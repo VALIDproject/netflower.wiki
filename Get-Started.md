@@ -18,5 +18,15 @@ If not explicitly hinted or labled, the requirement or process is equal for all 
 Special guide for ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) `Mac OSX`: [Guide NVM Mac](http://mfg.fhstp.ac.at/development/webdevelopment/nvm/)
 
 ### Git Bash && || GUI
-In order to pull the repository to your local machine, you need Git. It's best to install the Git GUI, which comes with a handful of great tools and visual browsing for branches. Download the installer for your platform and follow the instructions on the official site [Git GUI Installation](https://git-scm.com/downloads)
+In order to pull the repository to your local machine, you need Git. It's best to install the Git GUI, which comes with a handful of great tools and visual browsing for branches. Download the installer for your platform and follow the instructions on the official site [Git GUI Installation](https://git-scm.com/downloads). 
+After the installer finished, you should have Git installed globally and also the Git Bash available, which looks like this:
+
+<img src="https://github.com/doomsayer2/hello-world/blob/master/GitBash.PNG" width="400" >
  
+### IDE - Development Environment
+* The prefered Development environment, which this project is configured for is PyCharm, which can be downloaded here: **[PyCharm](https://www.jetbrains.com/pycharm/download/#section=windows)**
+The IDE inlcudes the TypeScript compiler as well as the SCSS compiler and other handy features like the VCS (Version Control) with Git.
+* Alternatively you can use [Sublime](https://www.sublimetext.com/3) for example 
+* Or you use [Atom](https://atom.io/), but please note that the project isn't specifically configured for other IDEs except PyCharm
+
+
