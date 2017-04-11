@@ -8,8 +8,8 @@
 2. System and Architectures used
 
 **[How to GIT]()**
-1. How to commit
-2. How to basic git
+1. How it works
+2. How to commit
 
 **[How to implement stuff]()**
 * Multiple .....
