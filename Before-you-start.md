@@ -18,6 +18,6 @@ As already mentioned *Phovea* comes with a variety of technologies all bundled t
 ### Version Control
 All source code of the *Phovea* system is hosted on the [official Github](https://github.com/phovea) repository. The source code for *VALID* is hosted on this repository. For more details about the Git flow and system, visit the next page.
 
-## [--> NEXT PAGE](https://github.com/VALIDproject/DyNetFlowVis/wiki/Before-you-start)
+## [--> NEXT PAGE](https://github.com/VALIDproject/DyNetFlowVis/wiki/How-to-GIT)
 
 
