@@ -26,7 +26,18 @@ After the installer finished, you should have Git installed globally and also th
 ### IDE - Development Environment
 * The prefered Development environment, which this project is configured for is PyCharm, which can be downloaded here: **[PyCharm](https://www.jetbrains.com/pycharm/download/#section=windows)**
 The IDE inlcudes the TypeScript compiler as well as the SCSS compiler and other handy features like the VCS (Version Control) with Git.
-* Alternatively you can use [Sublime](https://www.sublimetext.com/3) for example 
-* Or you use [Atom](https://atom.io/), but please note that the project isn't specifically configured for other IDEs except PyCharm
+* Alternatively you can use [Sublime](https://www.sublimetext.com/3) for example. 
+* Or you use [Atom](https://atom.io/), but please note that the project isn't specifically configured for other IDEs except PyCharm.
 
+### Framework specific
+In order to make updates to the framework behind, you will need the two basic systems that the *Phovea* framework relies on. The first you should install is [Yeoman](http://yeoman.io/), which is basically a build tool. Install it with the following command from your command line tool _(no matter where)_:
+```
+npm install -g yo
+```
+Next you need the [Phovea-Generator](https://github.com/phovea/generator-phovea), which is used for updating the framework if needed. Install it by executing the following command in your commandline tool _(no matter where)_:
+```
+npm install -g github:phovea/generator-phovea
+```
+
+## Installation
 
