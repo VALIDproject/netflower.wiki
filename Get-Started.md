@@ -8,7 +8,8 @@ _**NOTE:**_ All requirements and installations are described for the following p
 * ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) `Linux`
 
 If not explicitly hinted or labled, the requirement or process is equal for all three platforms.
-
+<br />
+<br />
 ## Requirements
 ### Node.js
 1. Fist of all you need to install **Node.js** and along side the `npm` (Node Package Manager). Download the latest version of **Node.js** here [Node.js Download](https://nodejs.org/en/download/) and use the installer.
@@ -39,5 +40,23 @@ Next you need the [Phovea-Generator](https://github.com/phovea/generator-phovea)
 npm install -g github:phovea/generator-phovea
 ```
 
+For ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) `Mac OSX` or ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) `Linux` you might need to use `sudo`.
+<br />
+<br />
 ## Installation
+Now it's time to install the latest version of *VALID* locally on your machine to start coding. Before yous start don't forget to head over to the other guides and read how you can contribute and interact with this repository.
+* For the installation open your `Git Bash` or `Terminal` and execute the following statements:
+```
+ git clone https://github.com/VALIDproject/valid.git
+ cd valid
+ npm install
+ ```
+ !! This will clone the repository `valid` to your current location, where you are in your command line. Preferably it should be your root path, e.g. for ![#1589F0](https://placehold.it/15/1589F0/000000?text=+) `Windows` it's `C:\` !!
 
+ _**Hint:** If `npm install` has error messages or is not doing much, change your WIFI connection or maybe some of your ports are blocked._
+
+* Next open up PyCharm or your Editor and open the Project. Then rightklick on the `package.json`, which is located in the root folder of the project and select `show npm scripts`. This will bring up a list of scripts that are handy to test or start the project and to build it once it's finished.
+
+<img src="https://github.com/doomsayer2/hello-world/blob/master/NpmScripts.PNG" width="400" >
+<br />
+<br />
