@@ -21,7 +21,7 @@ All source code of the *Phovea* system is hosted on the [official Github](https:
 <br />
 <br />
 ## SPECIALITIES of Phovea
-
+The *Phovea* system offers a variety of features, which have already been described, but also the programming or working with it directly is optimized and offers various handy.
 
 ## [--> NEXT PAGE](https://github.com/VALIDproject/DyNetFlowVis/wiki/How-to-GIT)
 
