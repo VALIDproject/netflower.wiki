@@ -15,5 +15,9 @@ As already mentioned *Phovea* comes with a variety of technologies all bundled t
 * [Jasmin](https://jasmine.github.io/) is a behavior-driven development framework for testing JavaScript code, which does not depend on any other JavaScript frameworks. Unit Tests are executed upon using the command `npm test` on the current working directory. For more details about testing with *Jasmine* visit: [Testing with Jasmine](https://code.tutsplus.com/tutorials/testing-your-javascript-with-jasmine--net-21229)
 [jQuery](https://jquery.org/) purpose is to make it much easier to use JavaScript on your website. Although D3 already adds some handy methods for accessing the DOM.
 
+### Version Control
+All source code of the *Phovea* system is hosted on the [official Github](https://github.com/phovea) repository. The source code for *VALID* is hosted on this repository. For more details about the Git flow and system, visit the next page.
+
+
 
 
