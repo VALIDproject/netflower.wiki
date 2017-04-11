@@ -1,6 +1,7 @@
 ## Framework
 We are using the fantastic [Phovea](http://phovea.caleydo.org/) framework, which offers a variety of handy tools for the development of client and client/server plugins. We are only using phovea as development environment as it brings the different Architectures and features we need. As *Phovea* is built on a range of standard technologies, it was the best choice and the continous support is also very handy and great.
-
+<br />
+<br />
 ## System and Architectures used
 As already mentioned *Phovea* comes with a variety of technologies all bundled to a easy to use package. The following tools and functionalites are used in *VALID*:
 ### Programming Languages
@@ -17,6 +18,10 @@ As already mentioned *Phovea* comes with a variety of technologies all bundled t
 
 ### Version Control
 All source code of the *Phovea* system is hosted on the [official Github](https://github.com/phovea) repository. The source code for *VALID* is hosted on this repository. For more details about the Git flow and system, visit the next page.
+<br />
+<br />
+## SPECIALITIES of Phovea
+
 
 ## [--> NEXT PAGE](https://github.com/VALIDproject/DyNetFlowVis/wiki/How-to-GIT)
 
