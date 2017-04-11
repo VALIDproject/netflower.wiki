@@ -6,6 +6,7 @@
 **[Before you start](https://github.com/VALIDproject/DyNetFlowVis/wiki/Before-you-start)**
 1. Framework
 2. System and Architectures used
+3. SPECIALITIES of Phovea
 
 **[How to GIT](https://github.com/VALIDproject/DyNetFlowVis/wiki/How-to-GIT)**
 1. How it works
