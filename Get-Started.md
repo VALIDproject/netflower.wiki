@@ -60,3 +60,11 @@ Now it's time to install the latest version of *VALID* locally on your machine t
 <img src="https://github.com/doomsayer2/hello-world/blob/master/NpmScripts.PNG" width="400" >
 <br />
 <br />
+
+## Updates to framework
+As we rely on a framework for easy development and advanced coding facilities, it's sometimes needed to update the framework. You don't need to to this specifically but only from time to time or if you are notified. The first command updates the workspace or plugin you are currently working with (for this repository it updates *DyNetFlowVis*):
+```
+yo phovea:update
+```
+* To update all repositories and all dependencies there is a `forEach.cmd`, which can be executed from the command line on ![#1589F0](https://placehold.it/15/1589F0/000000?text=+) `Windows`.
+* For ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) `Mac OSX` and ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) `Linux` users exists a `forEach` file, which has to be made executable [Make File Executable](http://askubuntu.com/questions/484718/how-to-make-a-file-executable)
