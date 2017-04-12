@@ -55,7 +55,7 @@ Now it's time to install the latest version of *VALID* locally on your machine t
 
  _**Hint:** If `npm install` has error messages or is not doing much, change your WIFI connection or maybe some of your ports are blocked._
 
-* Next open up PyCharm or your Editor and open the Project. Then rightklick on the `package.json`, which is located in the root folder of the project and select `show npm scripts`. This will bring up a list of scripts that are handy to test or start the project and to build it once it's finished.
+* Next open up PyCharm or your Editor and open the Project. Then right-click on the `package.json`, which is located in the root folder of the project and select `show npm scripts`. This will bring up a list of scripts that are handy to test or start the project and to build it once it's finished.
 
 <img src="https://github.com/doomsayer2/hello-world/blob/master/NpmScripts.PNG" width="400" >
 <br />
