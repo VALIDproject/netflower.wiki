@@ -44,7 +44,7 @@ For ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) `Mac OSX` or ![#f03
 <br />
 <br />
 ## Installation
-Now it's time to install the latest version of *VALID* locally on your machine to start coding. Before yous start don't forget to head over to the other guides and read how you can contribute and interact with this repository.
+Now it's time to install the latest version of *VALID* locally on your machine to start coding. Before you start don't forget to head over to the other guides and read how you can contribute and interact with this repository.
 * For the installation open your `Git Bash` or `Terminal` and execute the following statements:
 ```
  git clone https://github.com/VALIDproject/valid.git
