@@ -44,11 +44,11 @@ For ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) `Mac OSX` or ![#f03
 <br />
 <br />
 ## Installation
-Now it's time to install the latest version of *VALID* locally on your machine to start coding. Before you start don't forget to head over to the other guides and read how you can contribute and interact with this repository.
+Now it's time to install the latest version of *DyNetFlowVis* locally on your machine to start coding. Before you start don't forget to head over to the other guides and read how you can contribute and interact with this repository.
 * For the installation open your `Git Bash` or `Terminal` and execute the following statements:
 ```
  git clone https://github.com/VALIDproject/DyNetFlowVis.git
- cd valid
+ cd DyNetFlowVis
  npm install
  ```
  !! This will clone the repository `valid` to your current location, where you are in your command line. Preferably it should be your root path, e.g. for ![#1589F0](https://placehold.it/15/1589F0/000000?text=+) `Windows` it's `C:\` !!
