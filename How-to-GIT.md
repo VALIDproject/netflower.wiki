@@ -1,6 +1,7 @@
 The whole project is developed for a **GIT** usage. If you are not familar with git or how to commit, try the following tutorial first, to learn basic git commands: [Interactive Tutorial](https://try.github.io/levels/1/challenges/1)
 Furthermore it's necessary to understand the basic git flow or structure of this project, as multiple people are working on it at the same time.
-
+<br />
+<br />
 ## How it works
 The best practice for structuring a project is the following [Git branching](http://nvie.com/posts/a-successful-git-branching-model/) model.
 
@@ -25,7 +26,8 @@ This workflow **SLIGHTLY ADAPTED** is also used for *VALID* as it proved to be t
 * Try to help others with bugs and review code.
 * Assign issues to persons who can fix them reliantly.
 <br />
-<br />
+
 
 ## How to commit
-
+adsf
+a
