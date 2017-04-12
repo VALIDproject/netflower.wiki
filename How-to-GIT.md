@@ -24,3 +24,7 @@ This workflow **SLIGHTLY ADAPTED** is also used for *VALID* as it proved to be t
 * As issues is created, make sure labels are assigned correctly.
 * Try to help others with bugs and review code.
 * Assign issues to persons who can fix them reliantly.
+<br />
+<br />
+## How to commit
+
