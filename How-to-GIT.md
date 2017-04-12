@@ -26,5 +26,6 @@ This workflow **SLIGHTLY ADAPTED** is also used for *VALID* as it proved to be t
 * Assign issues to persons who can fix them reliantly.
 <br />
 <br />
+
 ## How to commit
 
