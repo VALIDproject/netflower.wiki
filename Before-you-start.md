@@ -23,7 +23,7 @@ All source code of the *Phovea* system is hosted on the [official Github](https:
 ## SPECIALITIES of Phovea
 The *Phovea* system offers a variety of features, which have already been described, but also the programming or working with it directly is optimized and offers various great features for development. The whole client application is structured like this:
 * `app.ts` - which is the starting point of the application
-* `views` - like in Angular, which can be changed dynamically
+* `views` - like in Angular, which can be changed dynamically.
 They are implemented as TypeScript Module, which means they have to be registered in the `phovea.js` file. This file exports the modules and implements them. Then the files can be created. More information in the detail guide. The views also create their own html elements or svg elemnts, which are built then. Furthermore change functions are bound.
 * `events` - which are the communication between views (Javascript Events)
 The [Events](https://github.com/phovea/phovea_core/blob/master/src/event.ts) are the main way to communicate between views. Import them first:
