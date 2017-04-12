@@ -29,5 +29,18 @@ This workflow **SLIGHTLY ADAPTED** is also used for *VALID* as it proved to be t
 
 
 ## How to commit
-adsf
-a
+It's recommended to use PyCharm for the commits, as it offers the best possibilities for version control and message comitting. Before you commit make sure there are no erros and write a meaningful, but short message in one of the following formats:
+For a single change, which either references an issue or closes it.
+```
+Fixes Bug XXX and implements (refs #IssueNr.) (closes #IssueNr.)
+```
+For multiple changes, which fixed various stuff.
+```
+Multiple Changes:
+* Fixes Bug XXX (refs #IssueNr.)
+* Removes XXX (closes #IssueNr.)
+etc. ...
+```
+
+Before we show an example commit with PyCharm and the workflow behind it, we would like to show you some useful tips and commands, when working in the command line of git.
+
