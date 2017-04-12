@@ -14,7 +14,7 @@ If not explicitly hinted or labled, the requirement or process is equal for all 
 ### Node.js
 1. Fist of all you need to install **Node.js** and along side the `npm` (Node Package Manager). Download the latest version of **Node.js** here [Node.js Download](https://nodejs.org/en/download/) and use the installer.
 2. If you have **Node.js** already installed, please check that you have the minimal version required `v6.9.1`. You can check which version you have by opening a command prompt and type `node -v`. If your version is older, please update the node version. 
-3. To update node, it's reccommended to use the `nvm` (Node Version Manager), which can be found under the following link [Node Version Manager](https://github.com/creationix/nvm) along all installation instructions.
+3. To update node, it's recommended to use the `nvm` (Node Version Manager), which can be found under the following link [Node Version Manager](https://github.com/creationix/nvm) along all installation instructions.
 
 Special guide for ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) `Mac OSX`: [Guide NVM Mac](http://mfg.fhstp.ac.at/development/webdevelopment/nvm/)
 
