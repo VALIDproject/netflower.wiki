@@ -16,7 +16,7 @@ This workflow **SLIGHTLY ADAPTED** is also used for *VALID* as it proved to be t
 3. Work on the feature branch locally and push it to the repository. (See next section for further details)
 4. After you finished your work on the branch, create a **Pull Request** which gets merged into the master branch, after a review.
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Nuvola_apps_important_green.svg/576px-Nuvola_apps_important_green.svg.png" width="50"> **A few things to note:** <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Nuvola_apps_important_green.svg/576px-Nuvola_apps_important_green.svg.png" width="50">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Nuvola_apps_important_green.svg/576px-Nuvola_apps_important_green.svg.png" width="50"> **DO's & DON'Ts:** <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Nuvola_apps_important_green.svg/576px-Nuvola_apps_important_green.svg.png" width="50">
 * If you commit to `master`, only do it for hotfixes, where you are absolutely sure.
 * Feature branches start always with `feature_` and then the name.
 * Create a `pull request` for your feature branch after its finsihed.
