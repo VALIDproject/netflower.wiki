@@ -42,5 +42,46 @@ Multiple Changes:
 etc. ...
 ```
 
-Before we show an example commit with PyCharm and the workflow behind it, we would like to show you some useful tips and commands, when working in the command line of git.
+***
 
+### Command Line:
+Before we show an example commit with PyCharm and the workflow behind it, we would like to show you some useful tips and commands, when working in the command line with git.
+* If you are in a git directory or workspace of an git project, you can use the following command to get a basic information about the current state of files (changed, excluded, ready to commit, etc.).
+```
+git status
+```
+* To add a new created file to the git tracking (if not done automatically by your IDE) you need to do it with the following command.
+```
+git add exampleFile.txt
+```
+* Once files are changed they are in the __staging area__, where they still can be removed from the commit or reverted. In order to commit the files and changes, type the following, with a meaningful message.
+```
+git commit -m "Added XXXX and Fixed XXXX"
+```
+* If you want to add multiple files of the same type, you can use wildcards.
+```
+git add '*.txt'
+```
+* To browse the history of changes git also offers a handy feature, which is called the **git log**.
+```
+git log
+```
+* The `push` command tells git where to put the local files on the remote repository and which branch. The example pushes the files to the `origin` branch of the remote repo.
+```
+// -u tells git to remember the branches so we can use next time just git push
+// origin is where we push
+// master is the name of the local branch we are on     
+
+git push -u origin master
+```
+* To get the latest changes you need to `pull` again from the repo.
+```
+// orgin is the remote branch where we pull from
+// master is the name of the local branch we pull into
+
+git pull origin master
+```
+* To view the changes of the most recent commit, compared to the current branch we can use the following command. To point to the most recent commit, we use the **HEAD** command.
+```
+git diff HEAD
+```
