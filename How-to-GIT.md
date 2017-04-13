@@ -109,4 +109,5 @@ git branch -d branchName
 ***
 
 ### PyCharm
+By using the IDE PyCharm, we have the advantage of having an integrated VCS (Version Control System). The system is well integrated into the IDE and will be explained shortly here. For more details, research on Pycharm and git usage. Here only the most important workflow for VALID will be shown in a showcase video.
 
