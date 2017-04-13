@@ -85,3 +85,28 @@ git pull origin master
 ```
 git diff HEAD
 ```
+* Another great use for the diff is to see the changes to `starged` files (the files which are in the pipeline for commiting).
+```
+git diff --staged
+```
+* Files can be removed aka `unstaged` by using a reset command.
+```
+git reset exampleFile.txt
+```
+* Files can also be changed back to what they have been before, by using the `checkout` command, as unstaging them only removes them from the commit pipeline.
+```
+git checkout --exampleFile.txt
+```
+* In order to create a new working branch, which later can be merged into the master branch, you can execute the following command.
+```
+git branch branchName
+```
+* After merging a feature branch into the master or main branch, you should clean it up.
+```
+git branch -d branchName
+```
+
+***
+
+### PyCharm
+
