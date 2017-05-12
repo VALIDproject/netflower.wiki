@@ -14,3 +14,5 @@
 
 **[How to implement stuff]()**
 * Multiple .....
+
+*** [Added Features Libraries Architectures](https://github.com/VALIDproject/DyNetFlowVis/wiki/Added-Features-Libraries-Architectures)
