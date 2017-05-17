@@ -20,3 +20,9 @@ A plugin for d3 which allows the creation of sankey diagrams easily.
 
 _@SEE:_ [Sankey](https://github.com/d3/d3-plugins/tree/master/sankey)<br/>
 _Installed:_ with import loader of phovea `import 'imports-loader?d3=d3!../lib/sankey.js';`
+
+### Localforage
+This is a immense and powerful wrapper for the standard ES6 features (IndexDB, WebSQL, LocalStorage) which allows the easy usage of those databases for offline storage of browser data. By using an asynchronous data store with a simple, localStorage-like API. It allows developers to store many types of data instead of just strings.
+
+_@SEE:_ [Localforage](https://localforage.github.io/localForage/)
+_Installed:_ with `npm`
