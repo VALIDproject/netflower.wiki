@@ -24,5 +24,5 @@ _Installed:_ with import loader of phovea `import 'imports-loader?d3=d3!../lib/s
 ### Localforage
 This is a immense and powerful wrapper for the standard ES6 features (IndexDB, WebSQL, LocalStorage) which allows the easy usage of those databases for offline storage of browser data. By using an asynchronous data store with a simple, localStorage-like API. It allows developers to store many types of data instead of just strings.
 
-_@SEE:_ [Localforage](https://localforage.github.io/localForage/)
+_@SEE:_ [Localforage](https://localforage.github.io/localForage/)<br/>
 _Installed:_ with `npm`
