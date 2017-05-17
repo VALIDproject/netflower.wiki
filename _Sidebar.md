@@ -12,7 +12,7 @@
 1. How it works
 2. How to commit
 
+**[Added Features Libraries Architectures](https://github.com/VALIDproject/DyNetFlowVis/wiki/Added-Features-Libraries-Architectures)**
+
 **[How to implement stuff]()**
 * Multiple .....
-
-**[Added Features Libraries Architectures](https://github.com/VALIDproject/DyNetFlowVis/wiki/Added-Features-Libraries-Architectures)**
