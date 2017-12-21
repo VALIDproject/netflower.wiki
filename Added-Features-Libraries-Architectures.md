@@ -5,7 +5,7 @@ As the project is using TypeScript for development, also the typings are install
 
 ***
 
-**Last updated: 24.11.2017**
+**Last updated: 21.12.2017**
 
 ***
 
@@ -78,3 +78,9 @@ _@SEE_ [BootSideMenu](https://github.com/AndreaLombardo/BootSideMenu)<br/>
 _Installed:_ with `npm` <br/>
 _Version:_ 0.0.1
 
+### Tippy.js
+Currently this is not really used or maybe will be used for the slider handles. However it offers a lightwight plugin that allows the use of custom tooltips that are even mobile and touch friendly.
+
+_@SEE_ [Tippy.js](https://atomiks.github.io/tippyjs/)<br/>
+_Installed:_ with `npm` <br/>
+_Version:_ 2.0.8
